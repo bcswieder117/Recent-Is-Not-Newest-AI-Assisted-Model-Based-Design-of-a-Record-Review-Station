@@ -1,6 +1,6 @@
 # Recent Is Not Newest: AI-Assisted Model-Based Design of a Record Review Station
 
-Abstract: The purpose of this study is to determine how a
+**Abstract**: The purpose of this study is to determine how a
 laboratory inspection station can support near-real-time review
 when the information available to the reviewer may differ from
 the most recent observation. We approach this problem through
